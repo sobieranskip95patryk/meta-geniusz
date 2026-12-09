@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sobieranskip95patryk.github.io/meta-geniusz/schemas/timeline-event.schema.json",
+  "title": "Zdarzenie kroniki META-GENIUSZ",
+  "description": "Schemat dla nowych zdarzeń. Starsze wpisy bez pól P4 pozostają zgodne wstecz.",
+  "type": "object",
+  "required": [
+    "event_id",
+    "date",
+    "space_id",
+    "status",
+    "title",
+    "description",
+    "verification_status"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^MG-EVT-[0-9]{8}-[0-9]{3,}$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "space_id": {
+      "type": "string",
+      "pattern": "^(GLOBAL|0[1-9]|1[01])$"
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIAL",
+        "UNVERIFIED",
+        "CONFLICTED",
+        "INFERENCE"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "related_spaces": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(0[1-9]|1[01])$"
+      }
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
