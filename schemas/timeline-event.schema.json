@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://sobieranskip95patryk.github.io/meta-geniusz/schemas/timeline-event.schema.json",
   "title": "Zdarzenie kroniki META-GENIUSZ",
-  "description": "Schemat dla nowych zdarzeń. Starsze wpisy bez pól P4 pozostają zgodne wstecz.",
+  "description": "Schemat dla nowych zdarzeń. Starsze wpisy bez pól P4 pozostają zgodne wstecz. Walidator publikacyjny musi włączać asercję format.",
   "type": "object",
   "required": [
     "event_id",
@@ -20,7 +20,8 @@
     },
     "date": {
       "type": "string",
-      "format": "date"
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
     },
     "space_id": {
       "type": "string",
@@ -49,7 +50,8 @@
     },
     "source_url": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$"
     },
     "related_spaces": {
       "type": "array",
@@ -61,7 +63,8 @@
     },
     "recorded_at": {
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
     },
     "notes": {
       "type": "string"
