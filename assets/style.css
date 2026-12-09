@@ -156,3 +156,10 @@ footer b{color:var(--gold);letter-spacing:.1em}
   html{scroll-behavior:auto}
   *{transition:none !important}
 }
+
+/* P3 evidence audit: provenance shown directly on each ecosystem card. */
+.verification{margin-top:14px;padding-top:12px;border-top:1px solid #ffffff14}
+.verification small{display:block;color:#8fa4ba;font-size:9px;line-height:1.6;letter-spacing:.04em;overflow-wrap:anywhere}
+.verification p{margin:7px 0;color:var(--muted);font-size:11px;line-height:1.55}
+.verification a{display:inline-block;margin-top:3px;font-size:10px;color:var(--gold);text-decoration:none}
+.verification a:hover{color:var(--gold-2)}
