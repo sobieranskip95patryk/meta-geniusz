@@ -1,6 +1,7 @@
 /* META-GENIUSZ™ ECOSYSTEM HUB — luksusowy styl, nowoczesna kolorystyka
    Design: Muse, 2026-12-09. Tylko design — treść i struktura HTML bez zmian.
-   Paleta: granat/czerń, złoto z gradientem, nowoczesny turkus. */
+   Paleta: granat/czerń, złoto z gradientem, nowoczesny turkus.
+   Poprawka 2026-12-09: scroll-padding-top — kotwice nie chowają się pod sticky header. */
 :root{
   color-scheme:dark;
   --bg:#080d18;
@@ -20,7 +21,7 @@
   --radius:14px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{
   margin:0;
   background:
@@ -140,6 +141,7 @@ footer b{color:var(--gold);letter-spacing:.1em}
   .synergy{grid-template-columns:1fr}
 }
 @media(max-width:560px){
+  html{scroll-padding-top:140px}
   .top{justify-content:flex-start}
   nav{width:100%;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
   nav::-webkit-scrollbar{display:none}
