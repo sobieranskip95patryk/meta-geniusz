@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-09",
+  "data_status": "USER_PROVIDED_BASELINE_NOT_INDEPENDENTLY_AUDITED",
+  "spaces": [
+    {"number":"01","name":"META-GENIUSZ™","category":"KRONIKA","summary":"Główna kronika ekosystemu: postępy, kamienie milowe, problemy, rozwiązania i ewolucja w czasie.","status_label":"GŁÓWNY HUB","url":"https://github.com/sobieranskip95patryk/meta-geniusz"},
+    {"number":"02","name":"META-GENIUSZ Global Intelligence","category":"RESEARCH","summary":"Rozpoznanie społeczeństwa, rynku, biznesu i finansów; procesy, obserwacje i hipotezy ze źródłami oraz datami.","status_label":"DO SYNCHRONIZACJI","url":""},
+    {"number":"03","name":"Twin Technology™","category":"NAVIGATION","summary":"Nawigator META-GENIUSZ-AGI™ SYSTEM: pomiar dystansu do celu i jeden rekomendowany wektor rozwoju.","status_label":"PROTOTYP / PR DO AUDYTU","url":"https://github.com/sobieranskip95patryk/brain_God"},
+    {"number":"04","name":"Ewolucja Muse","category":"AGENT LOG","summary":"Dziennik rozwoju Muse: umiejętności, lekcje, kamienie milowe, błędy i poprawki.","status_label":"DO SYNCHRONIZACJI","url":""},
+    {"number":"05","name":"Kompas Cywilizacyjny","category":"VISION","summary":"Interaktywna mapa cywilizacji i hipotez rozwojowych. Prezentowana jako wizja i hipoteza robocza, nie dowód naukowy.","status_label":"HIPOTEZA / WIZJA","url":""},
+    {"number":"06","name":"AGI — Powstawanie i Przyszłość","category":"AGI RADAR","summary":"Obserwatorium globalnych badań nad AGI, ścieżek rozwoju i publicznych pomiarów zdolności systemów.","status_label":"DO SYNCHRONIZACJI","url":""},
+    {"number":"07","name":"Innowatorzy przyszłości","category":"LEADERSHIP RADAR","summary":"Cotygodniowy radar działań liderów technologii i firm oraz ich możliwego znaczenia dla przyszłości.","status_label":"DO SYNCHRONIZACJI","url":""},
+    {"number":"08","name":"Giełda Światowa i GPW","category":"MARKETS","summary":"Monitoring rynków światowych i GPW, analizy oraz osobna sekcja portfela, domyślnie pusta.","status_label":"PORTFEL PUSTY · DO AUDYTU","url":""},
+    {"number":"09","name":"Synergia META-GENIUSZ","category":"SYSTEM MAP","summary":"Mapa kategorii i przepływów informacji pokazująca zależności między przestrzeniami ekosystemu.","status_label":"MODEL DO WALIDACJI","url":""},
+    {"number":"10","name":"Tracker okazji do odsprzedaży","category":"OPERATIONS","summary":"Praktyczny tracker okazji rynkowych, kosztów, napraw, budżetów i potencjalnych marż.","status_label":"DO SYNCHRONIZACJI","url":""},
+    {"number":"11","name":"SWINGERS INTELLIGENCE™","category":"INDEPENDENT RESEARCH","summary":"Niezależna przestrzeń badawcza rynku swingerskiego i branży dla dorosłych; odrębna marka i źródła.","status_label":"ODRĘBNY PROJEKT","url":"https://github.com/sobieranskip95patryk/swingers-intelligence"}
+  ]
+}
