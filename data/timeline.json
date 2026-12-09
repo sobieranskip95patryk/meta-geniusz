@@ -1,10 +1,31 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "updated_at": "2026-12-09",
-  "data_status": "INITIAL_SEED",
+  "data_status": "AUDIT_EVENT_ADDED",
   "events": [
-    {"date":"2026-12-09","status":"REPO CREATED","title":"Utworzenie głównego repozytorium META-GENIUSZ™","description":"Powstało publiczne repozytorium meta-geniusz. Rozpoczęto budowę portalu zbierającego 11 niezależnych przestrzeni w jedną kronikę."},
-    {"date":"2026-12-09","status":"ARCHITECTURE","title":"Ustanowienie modelu 11 przestrzeni","description":"Zdefiniowano główny hub jako warstwę agregującą podsumowania, statusy, wnioski i odnośniki. Treści źródłowe pozostają w swoich przestrzeniach."},
-    {"date":"2026-12-09","status":"DESIGN PRINCIPLE","title":"Jedna historia, bez duplikowania","description":"Ustalono zasadę: portal główny streszcza rozwój, nie kopiuje pełnych raportów i nie publikuje niezweryfikowanych danych jako faktów."}
+    {
+      "date": "2026-12-09",
+      "status": "REPO CREATED",
+      "title": "Utworzenie głównego repozytorium META-GENIUSZ™",
+      "description": "Powstało publiczne repozytorium meta-geniusz. Rozpoczęto budowę portalu zbierającego 11 niezależnych przestrzeni w jedną kronikę."
+    },
+    {
+      "date": "2026-12-09",
+      "status": "ARCHITECTURE",
+      "title": "Ustanowienie modelu 11 przestrzeni",
+      "description": "Zdefiniowano główny hub jako warstwę agregującą podsumowania, statusy, wnioski i odnośniki. Treści źródłowe pozostają w swoich przestrzeniach."
+    },
+    {
+      "date": "2026-12-09",
+      "status": "DESIGN PRINCIPLE",
+      "title": "Jedna historia, bez duplikowania",
+      "description": "Ustalono zasadę: portal główny streszcza rozwój, nie kopiuje pełnych raportów i nie publikuje niezweryfikowanych danych jako faktów."
+    },
+    {
+      "date": "2026-12-09",
+      "status": "P3 / EVIDENCE AUDIT 001",
+      "title": "Pierwszy audyt źródeł 11 przestrzeni",
+      "description": "Sprawdzono publiczne repozytoria i wskazane pliki. Potwierdzono portal główny i repozytorium SWINGERS INTELLIGENCE™, znaleziono częściowe ślady archiwalne i szkielet Kompasu. Pozostałe moduły oznaczono jako wymagające źródła lub dalszej weryfikacji. Nie utożsamiono istnienia repozytorium z działającym produktem."
+    }
   ]
 }
