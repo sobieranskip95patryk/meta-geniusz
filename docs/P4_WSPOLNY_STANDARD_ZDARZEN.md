@@ -1,6 +1,6 @@
 # P4 | Wspólny standard zdarzeń kroniki
 
-**Wersja:** 1.0.0  
+**Wersja:** 1.0.1  
 **Data:** 2026-12-09  
 **Zależność:** P3 | Audyt źródeł i statusów 11 przestrzeni
 
@@ -45,34 +45,36 @@ Ujednolicić zapis postępów we wszystkich 11 przestrzeniach META-GENIUSZ™ be
 - `CONFLICTED`: dostępne źródła są sprzeczne.
 - `INFERENCE`: wpis jest wnioskiem lub interpretacją, a nie bezpośrednim faktem źródłowym.
 
-Status dotyczy konkretnego zdarzenia, nie całego projektu ani jakości osoby lub organizacji.
+Status dotyczy konkretnego zdarzenia, nie całego projektu ani jakości osoby lub organizacji. Wpisy `INFERENCE` muszą być jawnie przedstawiane jako wnioski, nigdy jako potwierdzone fakty.
 
 ## Reguły integralności
 
 1. Nie usuwaj wcześniejszych zdarzeń tylko dlatego, że zmieniła się interpretacja. Dodaj zdarzenie korygujące i wskaż poprzedni wpis w `notes`.
 2. Nie podnoś statusu `PARTIAL` lub `UNVERIFIED` bez nowego dowodu.
-3. Brak adresu źródła nie może być maskowany ogólnym linkiem do strony głównej. Jeśli źródła nie ma, wpis musi to jawnie zaznaczyć.
+3. Brak adresu źródła nie może być maskowany ogólnym linkiem do strony głównej. Jeśli źródła nie ma, wpis musi to jawnie zaznaczyć w `notes` i otrzymać status zgodny z poziomem potwierdzenia.
 4. Rozdziel datę zdarzenia od daty jego rejestracji.
 5. Identyfikator zdarzenia jest niezmienny. Korekta treści nie może tworzyć konfliktu identyfikatorów.
 6. Zdarzenie globalne otrzymuje `space_id: "GLOBAL"`; nie przypisuj go arbitralnie do jednej przestrzeni.
 7. Powiązania w `related_spaces` muszą wskazywać istniejące identyfikatory przestrzeni.
 8. Historyczne wpisy bez nowych pól pozostają poprawne. Standard obowiązuje nowe zdarzenia od wdrożenia P4.
+9. Każdy walidator używany do publikacji musi włączać asercję `format` zgodnie z JSON Schema Draft 2020-12. Samo rozpoznanie `format` jako adnotacji nie wystarcza. Wzorce `pattern` w schemacie sprawdzają dodatkowo podstawowy zapis ISO, ale nie zastępują kontroli poprawności kalendarzowej dat i czasu.
 
 ## Wzorzec nowego zdarzenia
+
+Poniższy rekord jest wyłącznie przykładem struktury, a nie zapisem rzeczywistego, potwierdzonego zdarzenia:
 
 ```json
 {
   "event_id": "MG-EVT-20261209-001",
   "date": "2026-12-09",
   "space_id": "GLOBAL",
-  "status": "STANDARD PROPOSED",
-  "title": "Ustanowienie wspólnego standardu zdarzeń",
-  "description": "Zdefiniowano jednolity format rejestracji zdarzeń w 11 przestrzeniach.",
-  "verification_status": "VERIFIED",
-  "source_url": "https://github.com/sobieranskip95patryk/meta-geniusz",
+  "status": "EXAMPLE ONLY",
+  "title": "Przykładowy wpis demonstracyjny",
+  "description": "Rekord pokazuje strukturę danych i nie dokumentuje wykonanego wdrożenia.",
+  "verification_status": "UNVERIFIED",
   "related_spaces": ["01", "02", "09"],
   "recorded_at": "2026-12-09T00:00:00Z",
-  "notes": "Wpis wzorcowy. Czas należy zastąpić rzeczywistym czasem rejestracji."
+  "notes": "Przykład dokumentacyjny. Brak źródła dowodowego, ponieważ rekord nie opisuje rzeczywistego zdarzenia."
 }
 ```
 
@@ -86,5 +88,6 @@ P3 dostarcza statusy weryfikacji przestrzeni. P4 wprowadza osobną weryfikację 
 - Każde zdarzenie wskazuje przestrzeń lub `GLOBAL`.
 - Każde zdarzenie ma jawny `verification_status`.
 - Źródła są bezpośrednie i odpowiadają zakresowi twierdzenia.
+- Walidacja publikacyjna sprawdza formaty dat, czasu i URI z włączoną asercją `format`.
 - Starsze wpisy pozostają czytelne i nie wymagają migracji wstecznej.
 - Portal nie publikuje wniosków jako faktów.
