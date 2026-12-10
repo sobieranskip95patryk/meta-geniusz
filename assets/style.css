@@ -1,7 +1,8 @@
 /* META-GENIUSZ™ ECOSYSTEM HUB — luksusowy styl, nowoczesna kolorystyka
    Design: Muse, 2026-12-09. Tylko design — treść i struktura HTML bez zmian.
    Paleta: granat/czerń, złoto z gradientem, nowoczesny turkus.
-   Poprawka 2026-12-09: scroll-padding-top — kotwice nie chowają się pod sticky header. */
+   Poprawka 2026-12-09: scroll-padding-top — kotwice nie chowają się pod sticky header.
+   Poprawka 2026-12-10: kropka osi czasu wyśrodkowana na linii (left -31px), fade na krawędzi przewijanego menu na telefonie. */
 :root{
   color-scheme:dark;
   --bg:#080d18;
@@ -98,7 +99,7 @@ h2{
 .timeline{border-left:1px solid #53627a;margin-left:9px;padding-left:26px;display:grid;gap:22px}
 .event{position:relative}
 .event:before{
-  content:'';position:absolute;left:-32px;top:8px;width:9px;height:9px;background:var(--gold);border-radius:50%;
+  content:'';position:absolute;left:-31px;top:8px;width:9px;height:9px;background:var(--gold);border-radius:50%;
   box-shadow:0 0 0 5px #d8b66a20,0 0 14px var(--gold);
 }
 .event time{color:var(--gold);font-size:10px;letter-spacing:.12em}
@@ -143,7 +144,7 @@ footer b{color:var(--gold);letter-spacing:.1em}
 @media(max-width:560px){
   html{scroll-padding-top:140px}
   .top{justify-content:flex-start}
-  nav{width:100%;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  nav{width:100%;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
   nav::-webkit-scrollbar{display:none}
   .cards,.rules{grid-template-columns:1fr}
   .live{display:none}
