@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.1.0",
-  "updated_at": "2026-12-09",
-  "data_status": "AUDIT_EVENT_ADDED",
+  "schema_version": "1.2.0",
+  "updated_at": "2026-12-16",
+  "data_status": "CHRONICLE_UPDATED_DRAFT",
   "events": [
     {
       "date": "2026-12-09",
@@ -26,6 +26,24 @@
       "status": "P3 / EVIDENCE AUDIT 001",
       "title": "Pierwszy audyt źródeł 11 przestrzeni",
       "description": "Sprawdzono publiczne repozytoria i wskazane pliki. Potwierdzono portal główny i repozytorium SWINGERS INTELLIGENCE™, znaleziono częściowe ślady archiwalne i szkielet Kompasu. Pozostałe moduły oznaczono jako wymagające źródła lub dalszej weryfikacji. Nie utożsamiono istnienia repozytorium z działającym produktem."
+    },
+    {
+      "date": "2026-12-11",
+      "status": "PRODUCT ENGINEERING / PROPOSED",
+      "title": "Platforma wybrana jako pierwszy projekt produktowy",
+      "description": "Wybrano platformę META-GENIUSZ jako pierwszy kierunek prac inżynierii produktu. Przygotowano rejestr dokumentacji MG-PRODUCT-ENGINEERING-001. Stan projektu: PROPOSED; gotowość dokumentacyjna raportowana na poziomie 25%; implementacja techniczna nie została jeszcze potwierdzona."
+    },
+    {
+      "date": "2026-12-11",
+      "status": "KNOWLEDGE SYNC / PENDING",
+      "title": "Ustanowienie kontrolowanej synchronizacji z brain_God",
+      "description": "Przygotowano pakiet synchronizacyjny w oddzielnej gałęzi roboczej. Przyjęta zasada: materiały trafiają do przeglądu jako propozycje; główna gałąź archiwum pozostaje bez zmian do czasu decyzji Patryka. Nie jest to deklaracja automatycznej ani ciągłej synchronizacji."
+    },
+    {
+      "date": "2026-12-15",
+      "status": "PRODUCT DECISION / APPROVED",
+      "title": "Ustalenie nazwy produktu: PILOT",
+      "description": "Zatwierdzono nazwę produktu PILOT. Określenie „PILOT BOGA” pozostaje w wewnętrznym archiwum idei jako historyczna nazwa koncepcji. Rozpoczęto przejście od koncepcji do planowania produktu i dalszego przedsięwzięcia."
     }
   ]
 }
